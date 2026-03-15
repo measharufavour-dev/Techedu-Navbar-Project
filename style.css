@@ -1,0 +1,106 @@
+/* flex */
+/* flex direction */
+/* align-item */
+/* justify content */
+/* gap */
+
+/* ------------NAV BAR------------ */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: rgb(26, 32, 44);
+}
+
+.nav .text {
+  display: flex;
+  gap: 3rem;
+}
+.nav .text #first {
+  color: rgb(179, 186, 194);
+  font-weight: 900;
+  border: 2x solid white;
+  border-radius: 2px;
+}
+
+.nav .text span {
+  color: white;
+  font-weight: 900;
+}
+.nav .links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav .links a {
+  color: rgb(179, 186, 194);
+  text-decoration: none;
+}
+
+.btn #pub {
+  background-color: #227aff;
+  color: white;
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 0.3rem;
+  outline: none;
+  margin: 1.5rem;
+}
+
+.btn #pub option {
+  background: white;
+  color: black;
+  border: none;
+  outline: none;
+  font-weight: 300;
+}
+
+button {
+  border: none;
+  border-radius: 0.3rem;
+  padding: 1rem;
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+.btn {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.btn #pub:hover {
+  background-color: #053988;
+}
+
+.links a:hover {
+  color: white;
+}
+button:hover {
+  background-color: #053988;
+  color: white;
+}
+
+.text #first:hover {
+  color: white;
+}
+/* NAV BAR PLANNING */
+/* arrangement */
+/* background */
+/* buttons */
+
+/*For flex direction We have    ROWS AND COLOUMN */
+/* row reverse and column-reverse */
+
+/* For Justify Contents we have */
+/* space-between */
+/* space-around */
+/* space-evenly */
+/* center  */

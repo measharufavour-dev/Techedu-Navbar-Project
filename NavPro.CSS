@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* -----------------------------TOP-NAVBAR--------------------------------- */
+.top-navbar {
+  background-color: #c5c7c8a9;
+  padding: 0.4rem;
+  text-align: right;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+}
+ul {
+  list-style: none;
+  color: rgb(132, 2, 2);
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  padding-right: 1.5rem;
+  align-items: center;
+}
+
+.list-end {
+  padding-left: 1.5rem;
+}
+/* -----------------------------LOWER-NAVBAR--------------------------------- */
+.Lower-nav-bar {
+  position: relative;
+  z-index: 5;
+  font-family: "Inter", sans-serif;
+  width: 150vw;
+}
+.background-img {
+  width: 100vw;
+}
+
+.lower-nav {
+  position: absolute;
+  top: 0;
+  z-index: 10;
+  border-bottom: 0.8px solid rgba(255, 255, 255, 0.163);
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: baseline;
+  margin-top: 2rem;
+}
+a {
+  position: relative;
+  left: 0;
+  color: whitesmoke;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+a:hover {
+  color: rgb(214, 184, 184);
+}
+
+.logo {
+  padding-left: 1rem;
+  padding-right: 5remrem;
+}
+.first {
+  padding-left: 45rem;
+}
+.background-img {
+}
+/* ----------------------------------HERO HEADING---------------------------------- */
+h2 {
+  position: absolute;
+  bottom: 10;
+  z-index: 5;
+  margin-top: 15rem;
+  margin-left: 7rem;
+  color: rgba(214, 184, 184, 0.902);
+  font-size: 4rem;
+  font-weight: 700;
+  word-spacing: 0.1rem;
+  padding: 1rem;
+}
+.first-p {
+  font-size: 1.5rem;
+  font-weight: 200;
+  padding-top: 1rem;
+
+}
+span {
+  border: 1px solid rgba(247, 121, 18, 0.549);
+  border-radius: 10rem;
+  padding: 0.5rem;
+}
